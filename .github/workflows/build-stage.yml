@@ -61,11 +61,3 @@ jobs:
         with:
           from_artifact: false
           arch: ${{ inputs.arch }}
-          azure-tenant-id: ${{ secrets.AZURE_TENANT_ID }}
-          azure-client-id: ${{ secrets.AZURE_CLIENT_ID }}
-          azure-client-secret: ${{ secrets.AZURE_CLIENT_SECRET }}
-          azure-signing-endpoint: ${{ secrets.AZURE_SIGNING_ENDPOINT }}
-          azure-signing-account: ${{ secrets.AZURE_SIGNING_ACCOUNT }}
-          azure-signing-certificate-name: ${{ secrets.AZURE_SIGNING_CERTIFICATE_NAME }}
-          evs-account-name: ${{ vars.EVS_ACCOUNT_NAME }}
-          evs-passwd: ${{ secrets.EVS_PASSWD }}
