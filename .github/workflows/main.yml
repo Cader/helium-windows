@@ -23,14 +23,7 @@ jobs:
         arch: [x86_64]
       fail-fast: false
     uses: ./.github/workflows/build-steps.yml
-    secrets:
-      AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
-      AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
-      AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
-      AZURE_SIGNING_ENDPOINT: ${{ secrets.AZURE_SIGNING_ENDPOINT }}
-      AZURE_SIGNING_ACCOUNT: ${{ secrets.AZURE_SIGNING_ACCOUNT }}
-      AZURE_SIGNING_CERTIFICATE_NAME: ${{ secrets.AZURE_SIGNING_CERTIFICATE_NAME }}
-      EVS_PASSWD: ${{ secrets.EVS_PASSWD }}
+    secrets: inherit
     with:
       arch: ${{ matrix.arch }}
       runs-on: ${{ inputs.runner }}
